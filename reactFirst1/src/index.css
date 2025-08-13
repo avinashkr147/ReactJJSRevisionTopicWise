@@ -1,0 +1,7 @@
+@import "tailwindcss";
+#root{
+    /* background: #da4c4c; */
+    height: 100vh;
+    width: 100%;
+    /* color: #fff; */
+}
